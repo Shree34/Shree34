@@ -10,7 +10,7 @@
 
 
 ## <h1 align="center">Hey there 👋, I'm Shrinath Agre (Shri)</h1>
-<h3 align="center">4rd Year B.Tech E&TC • Web & Python Developer • Placement-Driven</h3>
+<h3 align="center">4th Year B.Tech E&TC • Web & Python Developer • Placement-Driven</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=440&lines=Future+Coder+%7C+Python+%7C+Web+Dev;Building+Projects+%7C" alt="Typing SVG" />
@@ -19,7 +19,7 @@
 ---
 
 ### 🌱 About Me
-- 🎓 Currently pursuing **Electronics & Telecommunication Engineering** (3rd year)
+- 🎓 Currently pursuing **Electronics & Telecommunication Engineering** (4th year)
 - 🔍 Passionate about **Python**, **HTML/CSS/JS**, and Backend development
 - 🎯 Actively preparing for placements—improving coding, interview skills, and soft skills
 - 💡 Always building — currently working on **[Python based projects]** 
@@ -62,7 +62,7 @@
 <p align="center">
   📧 Email: **shrinathagre@gmail.com**  
   🔗 LinkedIn: [Shrinath Agre](www.linkedin.com/in/shrinath-agre-64ba742a0)  
-  💼 Portfolio: []  
+  💼 Portfolio: 
 </p>
 
 ---
